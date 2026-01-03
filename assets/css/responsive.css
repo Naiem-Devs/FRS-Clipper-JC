@@ -1,0 +1,488 @@
+/* Big screen :1200px. */
+@media (min-width: 2000px) and (max-width: 150000px) {
+	.hero-area .img-fluid {
+		object-fit: contain;
+	}
+}
+
+@media (min-width: 1200px) and (max-width: 1500px) {
+	.menu-area nav ul li a {
+		font-size: 16px;
+	}
+
+	.header-area:before {
+		height: 80px;
+		top: 16px;
+		width: 64%;
+	}
+
+	.social__link {
+		right: 20px;
+	}
+
+	.header__info ul li a {
+		font-size: 15px;
+	}
+
+	.feedback__img {
+		margin-right: -240px;
+	}
+}
+
+/* Normal screen :992px. */
+@media (min-width: 992px) and (max-width: 1199px) {
+	.menu-area nav ul li a {
+		font-size: 16px;
+	}
+
+	.header-area:before {
+		height: 74px;
+		top: 16px;
+		width: 70%;
+	}
+
+	.social__link {
+		right: 20px;
+	}
+
+	.header__info ul li a {
+		font-size: 15px;
+	}
+
+	.feedback__img {
+		margin-right: -240px;
+	}
+	.hero-content {
+		margin-top: 260px;
+	}
+
+	.menu-area ul {
+		gap: 24px;
+	}
+
+	.hero-area {
+		height: 810px;
+	}
+
+	.Explore-img-2 {
+		max-width: 309px;
+	}
+
+	.Explore-img {
+		padding: 90px 0 75px;
+		padding-right: 90px;
+	}
+
+	.Explore-img-3 {
+		max-width: 241px;
+	}
+
+	.Watching__blk p {
+		font-size: 16px;
+	}
+
+	.Victoria-tab .flex {
+		flex-direction: column-reverse;
+		gap: 20px;
+	}
+	.service-img {
+		padding-right: 40px;
+	}
+
+	.Victoria-tab ul li {
+		max-width: max-content;
+	}
+
+	.feedback__blk p {
+		font-size: 15px;
+	}
+
+	.map__content .flex {
+		flex-direction: column;
+	}
+
+	.map__content ul a {
+		width: 100%;
+	}
+
+	.map__content ul {
+		width: 100%;
+	}
+
+	.Availability__blk {
+		padding: 30px;
+		height: auto;
+	}
+
+	.Availability__blk ul a {
+		font-size: 14px;
+	}
+
+	.Availability__blk ul {
+		gap: 16px 8px;
+	}
+
+	.Schedule__blk {
+		height: 100%;
+		padding-bottom: 0;
+	}
+
+	.Schedule__blk h5 {
+		font-size: 15px;
+	}
+
+	.Schedule__blk ul li p {
+		font-size: 15px;
+	}
+	.footer__nav a {
+		font-size: 14px;
+	}
+
+	.footer__content p {
+		font-size: 15px;
+	}
+
+	.footer__btm {
+		font-size: 14px;
+	}
+}
+
+/* Tablet screen :768px. */
+@media (min-width: 768px) and (max-width: 991px) {
+	:root {
+		--f18: 15px;
+		--f20: 16px;
+		--f22: 16px;
+		--f24: 18px;
+		--f28: 22px;
+		--f30: 24px;
+		--f32: 26px;
+		--f36: 28px;
+		--f40: 30px;
+		--f48: 32px;
+	}
+	.header-area:before {
+		max-width: 12%;
+	}
+	.hero-content h1 {
+		font-size: 40px;
+		max-width: 500px;
+	}
+
+	.hero-content {
+		margin-top: 320px;
+	}
+
+	.hero-area {
+		height: 720px;
+	}
+
+	.hero-area .img-fluid {
+		top: 0;
+	}
+
+	.social__link {
+		right: 20px;
+	}
+
+	.Explore-img {
+		display: none;
+	}
+
+	.Explore__content {
+		text-align: center;
+	}
+
+	.Explore__content ul {
+		justify-content: center;
+	}
+
+	.service-img {
+		display: none;
+	}
+
+	.service__content {
+		padding: 0;
+	}
+
+	.service-area {
+		padding: 80px 0;
+	}
+
+	.Salish__content {
+		text-align: center;
+		margin: 0;
+	}
+
+	.Salish__content a {
+		line-height: 1;
+	}
+
+	.feedback__img {
+		display: none;
+	}
+
+	.feedback-area {
+		padding: 50px;
+		padding-left: 120px;
+	}
+
+	.quite-icon {
+		max-width: 100px;
+	}
+
+	.map__content ul a {
+		width: 300px;
+	}
+
+	.map-img {
+		max-width: 370px;
+		margin: auto;
+		margin-bottom: 30px;
+	}
+
+	.Availability__blk {
+		height: auto;
+		padding-bottom: 40px;
+		margin-bottom: 20px;
+		width: 80%;
+		margin-inline: auto;
+	}
+
+	.Schedule__blk {
+		height: auto;
+		max-width: 80%;
+		margin-inline: auto;
+	}
+
+	.footer__nav {
+		margin-top: 40px;
+	}
+
+	.footer__content {
+		margin-top: 40px;
+	}
+}
+
+/* small screen :320px. */
+@media (max-width: 767px) {
+	:root {
+		--f18: 15px;
+		--f20: 16px;
+		--f22: 16px;
+		--f24: 18px;
+		--f28: 22px;
+		--f30: 24px;
+		--f32: 26px;
+		--f36: 28px;
+		--f40: 30px;
+		--f48: 32px;
+	}
+	.header-area:before {
+		max-width: 12%;
+		display: none;
+	}
+	.hero-content h1 {
+		font-size: 30px;
+		max-width: 302px;
+	}
+
+	.hero-content {
+		margin-top: 160px;
+	}
+
+	.hero-area {
+		height: 660px;
+	}
+
+	.hero-area .img-fluid {
+		top: 0;
+	}
+
+	.social__link {
+		right: 16px;
+		top: 100px;
+	}
+
+	.Explore-img {
+		display: none;
+	}
+
+	.Explore__content {
+		text-align: center;
+	}
+
+	.Explore__content ul {
+		justify-content: center;
+	}
+
+	.service-img {
+		display: none;
+	}
+
+	.service__content {
+		padding: 0;
+	}
+
+	.service-area {
+		padding: 70px 0;
+	}
+
+	.Salish__content {
+		text-align: center;
+		margin: 0;
+	}
+
+	.Salish__content a {
+		line-height: 1;
+	}
+
+	.feedback__img {
+		display: none;
+	}
+
+	.feedback-area {
+		padding: 40px;
+		padding-left: 60px;
+		padding-right: 11px;
+	}
+
+	.quite-icon {
+		max-width: 40px;
+		left: 15px;
+	}
+
+	.map__content ul a {
+		width: 300px;
+	}
+
+	.map-img {
+		max-width: 370px;
+		margin: auto;
+		margin-bottom: 30px;
+	}
+
+	.Availability__blk {
+		height: auto;
+		padding-bottom: 40px;
+		margin-bottom: 20px;
+		width: 100%;
+		margin-inline: auto;
+		padding: 20px;
+	}
+
+	.Schedule__blk {
+		height: auto;
+		max-width: 100%;
+		margin-inline: auto;
+		padding: 20px;
+	}
+
+	.Schedule__blk h5 {
+		font-size: 13px;
+	}
+
+	.footer__nav {
+		margin-top: 40px;
+	}
+
+	.footer__content {
+		margin-top: 0;
+	}
+	.header-top {
+		display: none;
+	}
+
+	.accordion {
+		flex-direction: column;
+		gap: 18px;
+	}
+
+	.accordion-item {
+		width: 100%;
+	}
+
+	.Victoria-tab .flex {
+		flex-direction: column;
+		gap: 20px;
+	}
+	.Watching-area {
+		padding: 70px 0;
+	}
+
+	.Salish-area {
+		padding: 70px 0;
+	}
+	.faq-area {
+		padding: 70px 0;
+	}
+
+	.map__content .flex {
+		flex-direction: column;
+	}
+
+	.map-price {
+		margin-top: 40px;
+		padding: 28px;
+	}
+
+	.price__card {
+		padding: 24px;
+	}
+
+	.price__card h3 {
+		font-weight: 600;
+	}
+
+	.price__card a {
+		line-height: 1;
+		height: 48px;
+	}
+	.footer__btm {
+		flex-direction: column;
+		text-align: center;
+		gap: 10px;
+	}
+	.footer-area {
+		padding-top: 60px;
+	}
+	.hero-btn {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.hero-btn a.thm_btn {
+		line-height: 1;
+		padding: 20px 40px;
+	}
+
+	.play-btn img {
+		width: 35px;
+		margin-right: 6px;
+	}
+	.social__link ul li i {
+		height: 20px;
+	}
+
+	.social__link ul li a {
+		width: 30px;
+		height: 30px;
+	}
+
+	.social__link ul {
+		gap: 10px;
+	}
+
+	.header-area {
+		margin: 0;
+		padding: 0;
+		padding-top: 10px;
+	}
+}
+
+/* Large Mobile screen :480px. */
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+	.container {
+		width: 450px;
+	}
+}
